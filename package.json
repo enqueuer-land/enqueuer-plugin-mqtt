@@ -36,5 +36,8 @@
   "dependencies": {
     "async-mqtt": "^2.3.0",
     "enqueuer": "^6.0.0"
+  },
+  "overrides": {
+    "glob-parent": "^5.1.2"
   }
 }
